@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the version you used."
+title: "Canopy Spectrum — Oasis Agritech plant research kit"
+type: software
+authors:
+  - name: "Oasis Agritech"
+repository-code: "https://github.com/oasisagritech/oasis-canopy-spectrum"
+url: "https://oasisagritech.org/products/canopy-spectrum/"
+license: MIT

@@ -1,0 +1,24 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content=width=device-width><title>Canopy Spectrum calculator</title><main><h1>Canopy Spectrum</h1><section><h2>Try a measurement</h2><p>Red and far-red inputs must already be dark-corrected, calibrated photon signals in the same units and optical geometry. Enter paired millimetre readings from the marked internode. The starting values are synthetic. Calculations run on this device.</p><form id="measurement-form"><label>Red photon signal<input type="number" step="any" required value="56"></label><label>Far-red photon signal<input type="number" step="any" required value="80"></label><label>Initial internode length (mm)<input type="number" step="any" required value="11"></label><label>Final internode length (mm)<input type="number" step="any" required value="16"></label><button type="submit">Calculate</button><output aria-live="polite"></output></form></section><script>function requireValue(valid) {
+  if (!valid) throw new Error("Check input ranges, counts and units.");
+}
+function calculate(values) {
+    requireValue(values.every(Number.isFinite));
+    const [red, far, start, end] = values;
+    requireValue(red >= 0 && far > 0 && start >= 0 && end >= 0);
+    return [red / far, end - start];
+}
+const form = document.querySelector("#measurement-form");
+const output = form.querySelector("output");
+function update() {
+  try {
+    const values = Array.from(form.querySelectorAll("input"), input => input.valueAsNumber);
+    const result = calculate(values);
+    requireValue(result.every(Number.isFinite));
+    output.textContent = result.map((n, i) => ["Red to far-red ratio", "Internode gain (mm)"][i] + " = " + Number(n.toPrecision(6))).join("\n");
+  } catch (error) {
+    output.textContent = error.message;
+  }
+}
+form.addEventListener("submit", event => { event.preventDefault(); update(); });
+form.addEventListener("input", () => { output.textContent = "Calculate to update the result."; });
+update();</script></main></html>

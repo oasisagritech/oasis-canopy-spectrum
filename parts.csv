@@ -1,0 +1,6 @@
+item,quantity,selection_or_reference
+Spectral head,1,"Broadband multispectral head with red and far-red channels, e.g. AS7265x breakout"
+Diffuser and clamp,1,Fix aperture plane at internode height and mark azimuth
+Offline logger,1,Use vendor evaluation board with USB export or a local serial logger
+Reference,loan,Calibrated spectroradiometer with matching field of view and diffuser
+Ruler and PAR meter,1 each,Millimetre scale and independent photosynthetic photon flux measurement

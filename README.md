@@ -1,0 +1,46 @@
+# Canopy Spectrum
+
+A small spectral head sits level with a tagged internode. A nursery technician pairs its red and far-red readings with a ruler measurement to decide which trays deserve a spacing trial.
+
+**Does crowding change the light at stem height before tomato seedlings stretch?** [Product page](https://oasisagritech.org/products/canopy-spectrum/) · [Study page](https://oasisagritech.org/studies/plant-senses/canopy-spectrum/) · [Research programme](https://oasisagritech.org/studies/plant-senses/)
+
+## Current evidence
+
+Research instrument concept with an offline analysis tool tested on synthetic records. Hardware calibration, plant observations and independent field trials are pending. The fixture values demonstrate the calculations.
+
+## Assemble the first bench
+
+Calibrated red and far-red photon signals, their ratio and the change in internode length in millimetres. Select the components in [parts.csv](parts.csv). Arrange them as described below. Obtain local quotations and agree access to the reference before purchasing components.
+
+Cap the aperture for dark readings, then record the head and reference side by side under daylight, shade cloth and mixed red/far-red LEDs. Fix gain and exposure. Convert the reference spectrum to photon units and integrate 650–670 and 720–740 nm. Fit the sensor mapping on one day and assess it on a different day. Retain raw counts, coefficients, saturation flags and reference files.
+
+## Run a measurement
+
+Python 3.9 or later, standard library only. From this folder run
+
+```sh
+python -m unittest -v
+python analyze.py example.csv
+python trial.py allocate --blocks 8 --seed 29173
+python trial.py summarize synthetic-trial.csv
+```
+
+Copy the example header into a fresh CSV. Red and far-red inputs must already be dark-corrected, calibrated photon signals in the same units and optical geometry. Enter paired millimetre readings from the marked internode. Each record needs a unique ID. The script rejects missing or invalid measurements and writes the complete result to standard output. Preserve the original CSV and redirect the output to a different file if desired.
+
+## Start a trial
+
+Save the allocation output to a fresh file before applying treatments. Keep its seed with the protocol. Record raw observations in [field-log.csv](field-log.csv). Use the allocation's outcome column for one endpoint per experimental unit. Tray-mean internode gain in mm (day 7 minus day 0).
+
+The summary command reports prespecified contrasts of within-block means and percentile intervals from 5,000 whole-block bootstrap samples. It requires the planned allocation in every block. Few blocks give imprecise intervals. Review missing units and report attrition separately before choosing an appropriate missing-data analysis. The synthetic trial exists to exercise this workflow.
+
+## Study and references
+
+[Study protocol](STUDY.md) · [Annotated research basis](RESEARCH.md) · [Bibliography CSV](references.csv)
+
+## Interpretation
+
+The ratio alone cannot establish yield loss, the best spacing, or an effective dusk-light treatment.
+
+## Licensing
+
+Software is licensed under the MIT license in [LICENSE](LICENSE). Documentation and example data are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party publications retain their own rights.
