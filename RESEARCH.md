@@ -8,19 +8,19 @@ Phytochrome responds to the balance of red and far-red light. Neighbouring leave
 
   Screening individual internodes from the light scattered by neighbours reduced early elongation in two seedling species. This motivates a side-facing sensor at stem height. [Source](https://doi.org/10.1126/science.247.4940.329)
 
-- **Cagnola et al. (2012), Plant Physiology.** 
+- **Stem Transcriptome Reveals Mechanisms to Reduce the Energetic Cost of Shade-Avoidance Responses in Tomato.** Cagnola, Ploschuk, Benech-Arnold, Finlayson, Casal · Plant Physiology · 2012
 
   A low red-to-far-red signal promoted stem growth in tomato. The experiment supports measuring elongation directly. It supplies no universal pruning threshold. [Source](https://doi.org/10.1104/pp.112.201921)
 
-- **ams OSRAM, AS7265x spectral sensor.** 
+- **ams OSRAM, AS7265x spectral sensor.**
 
   Broad sensor bands require calibration against an independent spectral reference. Check the actual channel centres and bandwidths before choosing a board. [Source](https://ams-osram.com/products/sensor-solutions/ambient-light-color-spectral-proximity-sensors/ams-as7265x-smart-spectral-sensor)
 
-- **Light signalling shapes plant–plant interactions in dense canopies.** Huber, Nieuwendijk, Pantazopoulou, Pierik · Plant, Cell &amp; Environment · 2020
+- **Light signalling shapes plant–plant interactions in dense canopies.** Huber, Nieuwendijk, Pantazopoulou, Pierik · Plant, Cell & Environment · 2020
 
   Review of how light quality changes with canopy depth. Specify sampling height, orientation and band limits in each record. [Source](https://doi.org/10.1111/pce.13912)
 
-- **Light from below matters: Quantifying the consequences of responses to far‐red light reflected upwards for plant performance in heterogeneous canopies.** Zhang, van Westreenen, He, Evers, Anten, Marcelis · Plant, Cell &amp; Environment · 2020
+- **Light from below matters: Quantifying the consequences of responses to far‐red light reflected upwards for plant performance in heterogeneous canopies.** Zhang, van Westreenen, He, Evers, Anten, Marcelis · Plant, Cell & Environment · 2020
 
   Upward-reflected far-red can affect plant performance. A fixed detector facing only upward misses some directions. [Source](https://doi.org/10.1111/pce.13812)
 
@@ -40,9 +40,9 @@ Phytochrome responds to the balance of red and far-red light. Neighbouring leave
 
   Plant layout links the optical environment to photosynthesis and fruit measurements. Include layout and row orientation in a nursery-to-field comparison. [Source](https://doi.org/10.1016/j.hpj.2025.03.010)
 
-- **Making the most of canopy light.** 
+- **Making the most of canopy light: shade avoidance under a fluctuating spectrum and irradiance.** Sellaro, Durand, Aphalo, Casal · Journal of Experimental Botany · 2024
 
-  A fluctuating canopy changes both spectrum and irradiance. Keep the time series alongside daytime summaries. [Source](https://academic.oup.com/jxb/article/76/3/712/7727419)
+  A fluctuating canopy changes both spectrum and irradiance. Keep the time series alongside daytime summaries. [Source](https://doi.org/10.1093/jxb/erae334)
 
 ## Open question
 
