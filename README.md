@@ -1,6 +1,6 @@
 # Canopy Spectrum
 
-**Software prototype (TRL 3)** · Red to far-red ratio. [Synthetic checks and limits](SOFTWARE-EVIDENCE.md). Hardware and field performance remain unverified.
+**Concept (TRL 2)** · Red to far-red ratio: software checked on synthetic data only ([checks and limits](SOFTWARE-EVIDENCE.md)). No physical build, real data or field trial yet.
 
 A small spectral head sits level with a tagged internode. A nursery technician pairs its red and far-red readings with a ruler measurement to decide which trays deserve a spacing trial.
 
@@ -8,7 +8,7 @@ A small spectral head sits level with a tagged internode. A nursery technician p
 
 ## Current evidence
 
-Research instrument with an offline analysis tool tested on synthetic records. Hardware calibration, plant observations and independent field trials are pending. The fixture values demonstrate the calculations.
+Research instrument concept with an offline analysis tool tested on synthetic records. Hardware calibration, plant observations and independent field trials are pending. The fixture values demonstrate the calculations.
 
 ## Assemble the first bench
 
