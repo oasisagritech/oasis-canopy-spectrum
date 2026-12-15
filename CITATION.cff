@@ -3,17 +3,16 @@ cff-version: 1.2.0
 message: If you use this work, please cite it as below.
 type: software
 title: 'Canopy Spectrum: red/far-red light at stem height and tomato seedling stretch'
-abstract: 'A side-facing red and far-red sensor head at stem height, paired with ruler measurements of
-  a marked internode, for a blocked tomato nursery spacing study. The kit holds offline analysis and trial-allocation
-  software, a study protocol, an annotated bibliography and a parts list. It is a research concept: the
-  software has passed automated tests on synthetic data only, and hardware calibration, plant trials and
-  field performance have not been verified.'
+abstract: Canopy Spectrum software prototype for red to far-red ratio. A synthetic example gave a ratio
+  of 0.7 and 5 mm internode gain. The browser calculation and Python agreed on 300 generated inputs. Allocation
+  and the separate blocked trial summary ran from the command line. Physical calibration and field validation
+  are pending.
 authors:
 - given-names: Hicham
   family-names: Haddad
   affiliation: Oasis Agritech
   orcid: https://orcid.org/0009-0006-3958-1190
-version: 0.1.0
+version: 0.2.0
 license: MIT
 repository-code: https://github.com/oasisagritech/oasis-canopy-spectrum
 url: https://oasisagritech.org/products/canopy-spectrum/

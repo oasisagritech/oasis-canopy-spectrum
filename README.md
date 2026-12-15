@@ -1,12 +1,14 @@
 # Canopy Spectrum
 
+**Software prototype (TRL 3)** · Red to far-red ratio. [Synthetic checks and limits](SOFTWARE-EVIDENCE.md). Hardware and field performance remain unverified.
+
 A small spectral head sits level with a tagged internode. A nursery technician pairs its red and far-red readings with a ruler measurement to decide which trays deserve a spacing trial.
 
 **Does crowding change the light at stem height before tomato seedlings stretch?** [Product page](https://oasisagritech.org/products/canopy-spectrum/) · [Study page](https://oasisagritech.org/studies/plant-senses/canopy-spectrum/) · [Research programme](https://oasisagritech.org/studies/plant-senses/)
 
 ## Current evidence
 
-Research instrument concept with an offline analysis tool tested on synthetic records. Hardware calibration, plant observations and independent field trials are pending. The fixture values demonstrate the calculations.
+Research instrument with an offline analysis tool tested on synthetic records. Hardware calibration, plant observations and independent field trials are pending. The fixture values demonstrate the calculations.
 
 ## Assemble the first bench
 
@@ -43,7 +45,7 @@ The ratio alone cannot establish yield loss, the best spacing, or an effective d
 
 ## Cite
 
-Haddad H. (2026). Canopy Spectrum v0.1.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25072106
+Haddad H. (2026). Canopy Spectrum v0.2.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25072106
 
 This DOI always resolves to the latest archived version.
 
