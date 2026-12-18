@@ -1,0 +1,32 @@
+{
+  "head": {
+    "volume": 17675.4,
+    "bed_area": 1746.1,
+    "overhang": 96.4,
+    "size": [
+      44.0,
+      40.0,
+      26.0
+    ]
+  },
+  "head-lid": {
+    "volume": 6272.3,
+    "bed_area": 1739.1,
+    "overhang": 0.0,
+    "size": [
+      44.0,
+      40.0,
+      4.3
+    ]
+  },
+  "stake-clamp": {
+    "volume": 6029.3,
+    "bed_area": 393.2,
+    "overhang": 63.3,
+    "size": [
+      44.0,
+      18.0,
+      16.0
+    ]
+  }
+}

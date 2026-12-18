@@ -1,0 +1,208 @@
+{
+ "scad": "canopy-spectrum.scad",
+ "parts": [
+  {
+   "name": "head",
+   "define": {
+    "part": "head"
+   },
+   "stl": "stl/head.stl",
+   "print_axis": "z",
+   "holes": [
+    [
+     [
+      22,
+      2,
+      14
+     ],
+     "y",
+     16
+    ]
+   ],
+   "open": [
+    [
+     22,
+     20,
+     15
+    ],
+    [
+     31.5,
+     2,
+     14
+    ],
+    [
+     42,
+     25,
+     10.5
+    ]
+   ],
+   "solid": [
+    [
+     10,
+     10,
+     1.5
+    ],
+    [
+     2,
+     20,
+     15
+    ],
+    [
+     42,
+     10,
+     15
+    ],
+    [
+     22,
+     38,
+     15
+    ],
+    [
+     5,
+     2,
+     20
+    ],
+    [
+     2,
+     2,
+     24.5
+    ],
+    [
+     42,
+     38,
+     24.5
+    ]
+   ],
+   "keep_size": [
+    "x",
+    "y",
+    "z"
+   ]
+  },
+  {
+   "name": "head-lid",
+   "define": {
+    "part": "head-lid"
+   },
+   "stl": "stl/head-lid.stl",
+   "print_axis": "z",
+   "holes": [
+    [
+     [
+      22,
+      20,
+      1.2
+     ],
+     "z",
+     3
+    ]
+   ],
+   "open": [],
+   "solid": [
+    [
+     5,
+     20,
+     1.2
+    ],
+    [
+     5.3,
+     20,
+     3.3
+    ],
+    [
+     39,
+     20,
+     3.3
+    ],
+    [
+     2,
+     2,
+     1.2
+    ]
+   ],
+   "keep_size": [
+    "x",
+    "y",
+    "z"
+   ]
+  },
+  {
+   "name": "stake-clamp",
+   "define": {
+    "part": "stake-clamp"
+   },
+   "stl": "stl/stake-clamp.stl",
+   "print_axis": "z",
+   "holes": [
+    [
+     [
+      0,
+      0,
+      8
+     ],
+     "z",
+     10.3
+    ],
+    [
+     [
+      12,
+      0,
+      8
+     ],
+     "y",
+     4.3
+    ],
+    [
+     [
+      27,
+      -7,
+      8
+     ],
+     "y",
+     3.4
+    ]
+   ],
+   "open": [
+    [
+     8,
+     0,
+     8
+    ]
+   ],
+   "solid": [
+    [
+     -7,
+     0,
+     8
+    ],
+    [
+     12,
+     5,
+     2
+    ],
+    [
+     12,
+     -5,
+     2
+    ],
+    [
+     20,
+     -7,
+     4
+    ],
+    [
+     33,
+     -7,
+     8
+    ]
+   ],
+   "keep_size": [
+    "x",
+    "y",
+    "z"
+   ],
+   "min_saving": 0,
+   "why": "small stake clamp: the ring and jaws come from the shared rod_clamp (now with a rounded tab); plate profiled only"
+  }
+ ]
+}
