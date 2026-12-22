@@ -15,6 +15,8 @@ module head() {
     union() {
       // body set in 1.6 mm on the sides and back (walls 2.4 mm); front stays 4 mm for the diffuser seat
       hull() { slab(2.2, 0.6, 43.4, 37.8, 1.8, 0, 0.6); slab(1.6, 0, 42.4, 38.4, 2.4, 0.6, 21.0); }
+      // pad on the back face for the stake clamp's two M3 screws, sloped underneath (no support)
+      hull() { translate([14, 38.3, 4.6]) cube([16, 1.7, 8.4]); translate([14, 38.3, 3]) cube([16, 0.1, 1]); }
       // full-size band at the top that the lid sits on, flared out at 50 degrees
       hull() { slab(1.6, 0, 42.4, 38.4, 2.4, 21.0, 21.1); slab(0, 0, 44, 40, 4, 23.0, 26); }
     }
@@ -22,6 +24,7 @@ module head() {
     translate([22, -1, 14]) rotate([-90,0,0]) cylinder(d=16, h=8);
     translate([22, 1.2, 14]) rotate([-90,0,0]) cylinder(d=20.4, h=1.8);  // diffuser seat
     translate([38, 20, 8]) cube([10, 10, 5]);                      // cable exit
+    for (x = [18, 26]) translate([x, 41, 8]) rotate([90, 0, 0]) cylinder(d=2.6, h=6);   // M3 self-tapping
   }
 }
 module head_lid() {
@@ -43,7 +46,7 @@ module stake_clamp() {
     translate([0, -5, 0]) rotate([90, 0, 0]) linear_extrude(4) offset(r=-2) offset(r=2) union() {
       hull() { translate([14, 0]) square([3, 16]); translate([29, 8]) circle(r=6); translate([14, 0]) square([21, 1]); }
     }
-    translate([27, -9, 8]) rotate([90,0,0]) hole(3.4, 20);
+    for (x = [21, 29]) translate([x, -9, 8]) rotate([90,0,0]) hole(3.4, 20);   // screws into the head
   }
 }
 
