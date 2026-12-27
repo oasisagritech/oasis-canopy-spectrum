@@ -50,10 +50,10 @@ module stake_clamp() {
   }
 }
 
-if (part == "head") head();
-if (part == "head-lid") head_lid();
-if (part == "stake-clamp") stake_clamp();
-if (part == "all") {
+mat_scale() if (part == "head") head();
+mat_scale() if (part == "head-lid") head_lid();
+mat_scale() if (part == "stake-clamp") stake_clamp();
+mat_scale() if (part == "all") {
   translate([0, 0, 0]) head();
   translate([0, 55, 0]) head_lid();
   translate([70, 20, 0]) stake_clamp();
