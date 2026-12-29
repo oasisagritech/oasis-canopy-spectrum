@@ -45,7 +45,7 @@ The ratio alone cannot establish yield loss, the best spacing, or an effective d
 
 ## Cite
 
-Haddad H. (2026). Canopy Spectrum v0.2.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25072106
+Haddad H. (2026). Canopy Spectrum v0.3.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25072106
 
 This DOI always resolves to the latest archived version.
 
